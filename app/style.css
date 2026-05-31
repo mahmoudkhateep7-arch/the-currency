@@ -1,0 +1,7 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-poppins: var(--font-poppins);
+  --font-raleway: var(--font-raleway);
+  --font-roboto: var(--font-roboto);
+}
