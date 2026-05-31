@@ -98,7 +98,7 @@ export default function Input() {
 
         className={`absolute  top-1/2 font-serif -translate-y-1/2 left-1/2 -translate-x-1/2 bg-sky-600
       
-      min-h-20 max-w-120 max-[440px]:w-80 w-120 max-[500px]:w-100 overflow-hidden py-4 px-3
+      min-h-20 max-w-120 max-[440px]:w-80 w-120 max-[500px]:w-100  py-4 px-3
       `}>
         <h3 className={`text-3xl text-center tracking-wide font-bold`}>{headerText}</h3>
 
